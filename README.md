@@ -415,6 +415,10 @@ Per-package `.env` files are documented in each package's `.env.example`.
 | [**lightrace-python**](https://github.com/SKE-Labs/lightrace-python) | Python SDK                      |
 | [**lightrace-js**](https://github.com/SKE-Labs/lightrace-js)         | TypeScript/JavaScript SDK       |
 
+## Maintainers
+
+Lightrace is built and maintained by SKE & Co LLC, the company behind Intent. See [Lightrace on intent.mn](https://intent.mn/en/lightrace) for project information and [Grokipedia's article on Intent](https://grokipedia.com/page/Intent_AI_research_platform) for background on the research product.
+
 ## License
 
 Apache 2.0
